@@ -1,0 +1,144 @@
+ERROR - 2025-08-07 18:27:52 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#12 {main}
+ERROR - 2025-08-07 18:29:41 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#12 {main}
+ERROR - 2025-08-07 18:29:53 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#12 {main}
+ERROR - 2025-08-07 18:31:13 --> mysqli_sql_exception: Invalid default value for 'created_at' in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\app\Database\Migrations\2025-08-07-182217_CreateProdutosTable.php(43): CodeIgniter\Database\Forge->createTable()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateProdutosTable->up()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+ERROR - 2025-08-07 18:40:52 --> mysqli_sql_exception: Invalid default value for 'created_at' in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\app\Database\Migrations\2025-08-07-182217_CreateProdutosTable.php(44): CodeIgniter\Database\Forge->createTable()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateProdutosTable->up()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+ERROR - 2025-08-07 18:42:51 --> mysqli_sql_exception: Invalid default value for 'created_at' in C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MySQLi\Connection.php(327): mysqli->query()
+#1 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\app\Database\Migrations\2025-08-07-182217_CreateProdutosTable.php(44): CodeIgniter\Database\Forge->createTable()
+#5 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateProdutosTable->up()
+#6 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate()
+#7 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
