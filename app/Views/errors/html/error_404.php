@@ -1,4 +1,55 @@
 <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erro 404</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #e74c3c;
+        }
+        h3 {
+            color: #555;
+        }
+
+    </style>
+ <div>
+    <h1>
+        <?php 
+            echo "Erro 404 - Página não encontrada\n"; 
+        ?>
+    </h1>
+    <h3>
+     <?php 
+        echo "essa página não existe\n"; 
+      ?>
+    </h3>
+    <h3> 
+     <?php 
+        echo "verifique o endereço digitado\n"; 
+     ?>
+    </h3>
+</div>
+
+
+</body>
+</html>
+
+
+
+
+
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">

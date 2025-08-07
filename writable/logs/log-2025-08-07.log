@@ -142,3 +142,38 @@ Stack trace:
 #11 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\system\Boot.php(133): CodeIgniter\Boot::runCommand()
 #12 C:\Users\julio.simao\Desktop\Codeignit\codeigniter4-framework-68d1a58\spark(87): CodeIgniter\Boot::bootSpark()
 #13 {main}
+<<<<<<< HEAD
+=======
+ERROR - 2025-08-07 21:55:09 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'estoque_code', 3306, '', 0)
+#1 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 C:\Users\julio\OneDrive\Desktop\CodeIgTreinamento-master\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+>>>>>>> 6be09a9 (erro 404)
